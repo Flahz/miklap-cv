@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Mikael Lapierre – CV</title>
+<style>
+  @page { size: Letter; margin: 0.65in 0.7in; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.4;
+    color: #222;
+    margin: 0;
+  }
+  header { margin-bottom: 14pt; }
+  h1 { font-size: 22pt; margin: 0; letter-spacing: 0.5pt; color: #1f3a5f; }
+  .titre { font-size: 11.5pt; color: #444; margin: 2pt 0 6pt; }
+  .contact { font-size: 10pt; color: #444; }
+  h2 {
+    font-size: 11.5pt;
+    text-transform: uppercase;
+    letter-spacing: 1pt;
+    color: #1f3a5f;
+    border-bottom: 1px solid #c9d3df;
+    padding-bottom: 3pt;
+    margin: 16pt 0 8pt;
+  }
+  p { margin: 0 0 6pt; }
+  .poste { margin-bottom: 11pt; }
+  .ligne, .employeur, h2 { break-after: avoid; }
+  li { break-inside: avoid; }
+  .ligne { display: flex; justify-content: space-between; align-items: baseline; }
+  .ligne strong { font-size: 10.5pt; }
+  .date { color: #555; font-size: 10pt; white-space: nowrap; }
+  .lieu { color: #555; }
+  .employeur { font-weight: bold; font-size: 11pt; margin: 4pt 0 4pt; }
+  ul { margin: 4pt 0 0; padding-left: 15pt; }
+  li { margin-bottom: 3pt; }
+  .tech { color: #666; font-size: 9.5pt; font-style: italic; margin-top: 4pt; }
+  .competences { margin: 0; padding: 0; list-style: none; }
+  .competences li { display: grid; grid-template-columns: 105pt 1fr; margin-bottom: 3pt; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Mikael Lapierre</h1>
+  <div class="titre">Génie logiciel</div>
+  <div class="contact">Laval, QC &nbsp;·&nbsp; mikael.lapierre.1@ens.etsmtl.ca &nbsp;·&nbsp; 438-888-8272 &nbsp;·&nbsp; Bilingue français / anglais</div>
+</header>
+
+<h2>Profil</h2>
+<p>Diplômé en génie logiciel de l'ÉTS, spécialisé en IA générative et en agents. Dans l'équipe IA de Loto-Québec, je crée des outils d'IA de bout en bout, du code jusqu'à l'infrastructure AWS.</p>
+
+<h2>Compétences</h2>
+<ul class="competences">
+  <li><b>Langages</b><span>Python, TypeScript, C#, Java, C/C++</span></li>
+  <li><b>IA</b><span>Claude, GPT, Gemini, Claude Code, Codex, agents, MCP, évaluation d'agents, LLM, vision par ordinateur</span></li>
+  <li><b>Web</b><span>FastAPI, Django, React, .NET, Node.js, REST</span></li>
+  <li><b>AWS</b><span>ECS Fargate, Lambda, Step Functions, EventBridge, API Gateway, S3, Aurora (RDS), DynamoDB, SQS, SageMaker, Bedrock, MWAA (Airflow), Glue, Athena, ECR, EC2, ALB, Route 53, VPC, IAM, KMS, Secrets Manager, CloudWatch, Cognito</span></li>
+  <li><b>DevOps</b><span>Terraform (HCP Terraform), Docker, GitLab CI/CD, Dynatrace, Langfuse, Prometheus, Grafana</span></li>
+  <li><b>Données</b><span>PostgreSQL, MongoDB, Redis, Kafka</span></li>
+</ul>
+
+<h2>Expérience</h2>
+
+<div class="employeur">Loto-Québec, équipe IA <span class="lieu">· Montréal</span></div>
+
+<div class="poste">
+  <div class="ligne"><strong>Technicien en informatique</strong><span class="date">08/2026 – présent</span></div>
+  <ul>
+    <li><b>Besoins clients :</b> rencontre des clients pour comprendre leurs besoins et les transformer en logiciels qui apportent de la valeur.</li>
+    <li><b>Software Factory :</b> plateforme interne où des agents IA prennent un ticket et livrent le code.</li>
+    <li><b>Orchestration agentique :</b> un orchestrateur confie chaque ticket à des agents spécialisés (code, revue, correction de la CI).</li>
+    <li><b>Évaluation des agents :</b> qualité, coût et durée de chaque tâche, pour comparer les modèles et les réglages.</li>
+    <li><b>Déploiement CI/CD via Terraform :</b> un seul pipeline GitLab teste, construit les images et déploie une infra AWS native (ECS Fargate, Aurora, ALB, Lambda).</li>
+    <li><b>Catalogue de skills pour agents :</b> réutilisable par toute l'équipe via une marketplace.</li>
+  </ul>
+</div>
+
+<div class="poste">
+  <div class="ligne"><strong>Stagiaire en génie logiciel</strong><span class="date">01/2026 – 08/2026</span></div>
+  <ul>
+    <li><b>Traduction des règles de jeux</b> de l'anglais au français : environ 1 000 jeux par année, traduits à l'interne. Mise en page des PDF conservée, logos repérés par un modèle YOLO entraîné sur SageMaker.</li>
+    <li><b>Tri de CV par LLM :</b> plus de 300 CV en moins de 5 minutes. Réduction d'environ 70 % du temps de tri.</li>
+    <li><b>Self-healing :</b> les erreurs en production (ex. HTTP 500) déclenchent AWS DevOps Agent, qui propose la correction.</li>
+    <li><b>Gabarit CI/CD</b> (GitLab CI, Terraform Cloud) repris par l'équipe pour ses autres projets IA.</li>
+  </ul>
+</div>
+
+<div class="poste">
+  <div class="employeur">Pro Meubles Inc. (Artopex) <span class="lieu">· Granby</span></div>
+  <div class="ligne"><strong>Développeur logiciel (stage, puis temps partiel)</strong><span class="date">05/2024 – 12/2025</span></div>
+  <ul>
+    <li><b>Mise en production automatisée</b> des meubles avec une application C# (MVC). Avant, tout se faisait à la main.</li>
+    <li><b>Détection automatique des erreurs</b> dans les fichiers de production.</li>
+    <li>Tests unitaires et maintenance de l'application.</li>
+  </ul>
+</div>
+
+<h2>Projets</h2>
+
+<div class="poste">
+  <div class="ligne"><strong>BrokerX, plateforme de courtage en microservices</strong><span class="date">ÉTS</span></div>
+  <ul>
+    <li><b>Architecture :</b> 4 microservices .NET 8 (identité, ordres, portefeuilles, données de marché) derrière une passerelle Kong.</li>
+    <li><b>Événements :</b> les services communiquent par Kafka. Une saga chorégraphiée, sans orchestrateur central, relie ordres et portefeuilles.</li>
+    <li><b>Ordres :</b> moteur d'appariement, pattern Outbox, cache Redis et carnets d'ordres diffusés en temps réel avec SignalR.</li>
+    <li><b>Sécurité :</b> JWT, MFA par SMS et vérification par courriel.</li>
+    <li><b>Suivi et documentation :</b> Prometheus et Grafana, décisions d'architecture (ADR), arc42 et DDD.</li>
+  </ul>
+</div>
+
+<h2>Hackathons</h2>
+
+<div class="poste">
+  <div class="ligne"><strong>Hackathon PolyFinances</strong><span class="date">Polytechnique Montréal · 2026</span></div>
+</div>
+<div class="poste">
+  <div class="ligne"><strong>ApplETS Mobile Challenge</strong><span class="date">ÉTS · 2025</span></div>
+  <div class="lieu">Hackathon interuniversitaire de 24 h en développement mobile, en équipe.</div>
+</div>
+
+<h2>Formation</h2>
+
+<div class="poste">
+  <div class="ligne"><strong>Baccalauréat en génie logiciel</strong> <span class="date">2023 – 2026</span></div>
+  <div class="lieu">École de technologie supérieure (ÉTS), Montréal</div>
+</div>
+<div class="poste">
+  <div class="ligne"><strong>DEC en sciences de la nature</strong> <span class="date">2020 – 2023</span></div>
+  <div class="lieu">Collège Montmorency, Laval</div>
+</div>
+
+<h2>Activités</h2>
+<p>Membre de l'équipe eSports de l'ÉTS.</p>
+
+</body>
+</html>
